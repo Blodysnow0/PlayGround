@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#101513" />
+  <title>Elsewhere — a world of your making</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Elsewhere home"><span class="brand-mark">✳</span> elsewhere<span class="brand-period">.</span></a>
+      <div class="top-actions"><span class="autosave"><i></i> YOUR STORY, YOURS</span><button class="icon-button" id="sound-toggle" aria-label="Toggle ambient sound" title="Ambient sound">♫</button><button class="icon-button" id="help-button" aria-label="How to play" title="How to play">?</button></div>
+    </header>
+    <main id="main-content"></main>
+    <footer><span>AN UNWRITTEN WORLD</span><span>MADE OF YOUR CHOICES <b>✳</b></span></footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="help-dialog" class="modal"><button class="modal-close" aria-label="Close">×</button><span class="eyebrow">A LITTLE ORIENTATION</span><h2>Make a world.<br>Find your way.</h2><p>Shape a world and a character, then step into a story that changes with every decision. There are no wrong answers—only different lives.</p><p>Your progress saves on this device. Choose <b>Begin again</b> whenever you want to dream up a new beginning.</p></dialog>
+  <script src="game.js"></script>
+</body>
+</html>
